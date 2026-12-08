@@ -1,0 +1,6 @@
+site_name: TikExporter Technical Reference
+site_description: Field schema, native Excel (.xlsx) 19-digit ID text locking, UTF-8 BOM CSV, structured JSON, and public TikTok viewer documentation.
+nav:
+  - Overview: index.md
+  - Comment Export Schema (CSV, XLSX, JSON): comment-export-schema.md
+  - Public Viewer & Repost Matrix: anonymous-viewing-matrix.md
